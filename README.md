@@ -19,7 +19,7 @@ python3.11 -m venv .venv
   --local-dir models/qwen3-8b-4bit
 ```
 
-For optional systematic-name conversion, install Java and download `opsin-cli-2.9.0.jar` from the [OPSIN 2.9.0 release](https://github.com/dan2097/opsin/releases/tag/2.9.0) into `tools/`.
+For optional systematic-name conversion, install Java 8 or later. The project includes the [OPSIN CLI 2.9.0 release](https://github.com/dan2097/opsin/releases/tag/2.9.0) at `tools/opsin-cli-2.9.0.jar` and its [MIT license](tools/opsin-LICENSE.txt).
 
 Choose a mode in the terminal:
 
