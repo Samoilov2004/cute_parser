@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local models, third-party tools, and collection outputs
+.DS_Store
+/.cache/
+/models/
+/tools/opsin-cli-2.9.0.jar
+/results/
+/*_output/
